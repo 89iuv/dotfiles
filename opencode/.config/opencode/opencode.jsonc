@@ -37,8 +37,8 @@
         "apiKey": "{env:ZCAT_LLM_KEY}"
       },
       "models": {
-        "qwen3.8-27b-gsq-rco": {
-          "name": "Qwen 3.8 27B GSQ RCO",
+        "qwen/qwen4-35b-a3b": {
+          "name": "Qwen 4 35B A3B",
           "limit": {
             "context": 81920,
             "output": 32768
